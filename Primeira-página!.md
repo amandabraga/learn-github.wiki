@@ -11,4 +11,4 @@ Repositório para aprendizado!
 
 ## Tópico 3
 
-![Octocat meditando](https://cdn.dribbble.com/userupload/20246953/file/original-96513a405d8ec0b070ac7847d24e7ba8.gif)
+![Octocat dancando](https://octodex.github.com/images/hula_loop_octodex03.gif)
