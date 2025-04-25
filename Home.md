@@ -1,1 +1,2 @@
-Bem-vinda! Acessa as demais páginas do projeto
+**Bem-vinda!** 
+Acesse as demais páginas do projeto
