@@ -1,1 +1,1 @@
-Welcome to the learn-github wiki!
+Bem-vinda! Acessa as demais páginas do projeto
